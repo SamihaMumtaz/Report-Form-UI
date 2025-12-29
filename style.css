@@ -1,0 +1,23 @@
+.informationtable {
+    background-color: #013133;
+    color: white;
+}
+
+.table {
+    width: 860px;
+    border: 1px solid;
+}
+
+.table-data {
+    width: 365px;
+    text-align: right;
+    border: 1px solid;
+}
+
+.Table-Data {
+    border: 1px solid;
+}
+
+.table-input {
+    text-align: center;
+}
